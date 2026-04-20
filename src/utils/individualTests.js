@@ -1,0 +1,80 @@
+export const individualTestData = [
+    {
+        "id": "24",
+        "sys_uid": "65B9E7D398FC1",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "3160-9",
+        "long_common_name": "Volume of Semen",
+        "panel_requirement": null,
+        "ucum_units": "mL",
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:23"
+    },
+    {
+        "id": "25",
+        "sys_uid": "65B9E7D3E0D47",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "10580-9",
+        "long_common_name": "Liquefaction [Time] in Semen",
+        "panel_requirement": null,
+        "ucum_units": "min",
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:23"
+    },
+    {
+        "id": "26",
+        "sys_uid": "65B9E7D46A76A",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "32789-0",
+        "long_common_name": "Viscosity of Semen Qualitative",
+        "panel_requirement": null,
+        "ucum_units": null,
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:24"
+    },
+    {
+        "id": "27",
+        "sys_uid": "65B9E7D4DA3F5",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "10569-2",
+        "long_common_name": "Color of Semen",
+        "panel_requirement": null,
+        "ucum_units": null,
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:24"
+    },
+    {
+        "id": "28",
+        "sys_uid": "65B9E7D55F30D",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "2295-4",
+        "long_common_name": "Fructose [Mass/volume] in Semen",
+        "panel_requirement": null,
+        "ucum_units": "mg/dL",
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:25"
+    },
+    {
+        "id": "29",
+        "sys_uid": "65B9E7D5E7893",
+        "partner_uid": "65A8EEA255A9B",
+        "parent_loinc": "13361-1",
+        "parent_name": "Semen analysis panel",
+        "panel_loinc_num": "2752-4",
+        "long_common_name": "pH of Semen",
+        "panel_requirement": null,
+        "ucum_units": "[pH]",
+        "is_active": "1",
+        "created_at": "2024-01-31 11:55:25"
+    }
+]

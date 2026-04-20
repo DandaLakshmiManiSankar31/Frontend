@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz@9..40&family=Poppins&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    font-family: 'DM Sans', sans-serif;
+}
+
+:root {
+    --primary-color: #15C2D5;
+    --secondary-color: rgba(215, 246, 255, 1);
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+::selection {
+    background: var(--primary-color);
+    color: white;
+}
+
+
+
+@layer base {
+    ul, ol {
+      list-style: revert;
+    }
+  }
+
+/* div{
+    background-color: white;
+} */
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0;
+}
+
+.gray-text {
+    font-size: 14px;
+    color: #ADADAD;
+    text-transform: capitalize;
+}
+
+.title {
+    color: #1F1F1F;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: capitalize;
+}
+
+.border-gray-custom {
+    border-radius: 12px;
+    border: 1px solid #F6F6F6;
+}
+
+.named-logo {
+    width: 50.28px;
+    height: 50.28px;
+    background: rgba(215, 246, 255, 1);
+    color: rgba(7, 199, 255, 1);
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.switch {
+    background: rgba(213, 255, 208, 1);
+}
+
+.switch div {
+    background: transparent !important;
+}
+
+.ant-switch-checked .ant-switch-inner {
+    background-color: var(--primary-color);
+}
+
+.ant-switch-inner {
+    background-color: #D9D9D9;
+}
+
+.department {
+    display: flex;
+    padding: 1px 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background: rgba(232, 250, 255, 1);
+    color: rgba(7, 199, 255, 1);
+    border-radius: 48px;
+}
+
+.break-line {
+    height: 1px;
+    background: #eee;
+}
+
+.custom-table td {
+    padding: 8px 16px !important;
+}
+
+input[type="radio"] {
+    height: 15px;
+    width: 15px; 
+    vertical-align: middle;
+  }
+
+.ck-powered-by {
+    display: none;
+}
+
+@layer base {
+
+    ul,
+    ol {
+        list-style: revert;
+    }
+}
+
+.custom-shadow {
+    box-shadow: 2px 1px 1px 2px #00000040;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.85;
+    }
+}
+.animate-pulse-custom {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.ant-btn-sm {
+    background-color: #05B6D3;
+}
